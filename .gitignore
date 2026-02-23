@@ -1,0 +1,8 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Node.js (if you add build tools later)
+node_modules/
+dist/
+.env
